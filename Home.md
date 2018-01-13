@@ -10,3 +10,6 @@ Technology used:
 -	TRAVIS CI for continuous builds and integration testing.
 
 VuEx, Vuetify, Material Component Framework, Mocha, Node JS.
+
+Source documentation:
+https://github.com/MikeSmvl/classifieds/wiki
